@@ -2,7 +2,7 @@
 
 ![Python](https://img.shields.io/badge/Realease-Repositorio-blue?logo=github)
 ![GitHub release](https://img.shields.io/badge/Python%20Paquete%20pip-8A2BE2)
-![Build Status](https://img.shields.io/badge/Package-V0.1.0-orange)
+![Build Status](https://img.shields.io/badge/Packages-V0.1.0-orange)
 
 
 Mi primer paquete `pip` de prueba desarrollado como ejercicio práctico del curso de **Git y GitHub** en **Platzi**. Este proyecto demuestra cómo estructurar un paquete en Python, gestionar versiones mediante *Releases* y automatizar la compilación de distribuciones (`.whl` y `.tar.gz`) usando **GitHub Actions**.
