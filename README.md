@@ -1,7 +1,7 @@
 # PaqueteClubScript (`ReleasesRepositorio`)
 
 ![Python](https://img.shields.io/badge/Realease-Repositorio-blue?logo=github)
-![GitHub release](https://img.shields.io/badge/just%20the%20message-8A2BE2)
+![GitHub release](https://img.shields.io/badge/Python%20Paquete%20pip-8A2BE2)
 ![Build Status](https://img.shields.io/badge/Package-V0.1.0-orange)
 
 
