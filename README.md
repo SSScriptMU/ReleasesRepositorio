@@ -1,8 +1,9 @@
 # PaqueteClubScript (`ReleasesRepositorio`)
 
-![Python-3.8+-blue?logo=python](https://img.shields.io/badge/github-repo-blue?logo=github)
-![Release-v0.1.0-brightgreen?logo=github](https://img.shields.io/badge/just%20the%20message-8A2BE2)
-![Build-Passing-success](https://img.shields.io/badge/coverage-95%25-orange)
+![Python](https://img.shields.io/badge/Python-Release-blue?logo=github)
+![GitHub release](https://img.shields.io/badge/Packages%20V%200.1.0-8A2BE2)
+![Build Status](https://img.shields.io/badge/Build-Status25-orange)
+
 
 Mi primer paquete `pip` de prueba desarrollado como ejercicio práctico del curso de **Git y GitHub** en **Platzi**. Este proyecto demuestra cómo estructurar un paquete en Python, gestionar versiones mediante *Releases* y automatizar la compilación de distribuciones (`.whl` y `.tar.gz`) usando **GitHub Actions**.
 
